@@ -104,6 +104,7 @@
 - [Squoosh](https://squoosh.app/) - Browser-based image compression and optimization tool.
 - [Remove.bg](https://www.remove.bg/) - Remove backgrounds from images online.
 - [Quick Image Kit](https://quickimagekit.com/?utm_source=github&utm_medium=awesome_list&utm_campaign=awesome_browser_tools) - Free browser-local image compressor with exact file-size targets, plus resize, convert, crop and favicon tools; no upload or account required.
+- [LocalFileKit](https://www.getlocalfilekit.com/) - Free image, audio/video and PDF tools (compress, resize, convert, merge, split) that run in the browser; files stay on the device, no upload or signup.
 
 ## PDF Tools
 
