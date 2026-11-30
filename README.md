@@ -30,6 +30,7 @@
 - [Mini Golf Cost Calculator](https://minigolfspots.com/mini-golf-cost-calculator) - Estimate mini-golf outing costs from entered prices, player counts, fees, tax and deposits.
 - [Naratake Food Cost Calculator](https://naratake.com/en/tools/food-cost-calculator) - Free per-portion food cost and menu pricing calculator with target profit margin.
 - [Omni Calculator](https://www.omnicalculator.com/) - Extensive collection of calculators covering science, finance, health, and everyday calculations.
+- [PagalHo](https://www.pagalho.co.uk/) - Free online calculators and everyday tools: age, percentage, word, unit, QR code and link tools, no sign-up.
 - [TuffSearch](https://tuffsearch.com/) - 290+ free browser-based calculators for paycheck and tax, health, food quantities and game drop chances.
 - [WattsCalc](https://wattscalc.com) - Free wattage and electricity cost calculator for appliances and devices.
 - [Wolfram Alpha](https://www.wolframalpha.com/) - Computational knowledge engine for mathematics, science, and many other subjects.
