@@ -80,6 +80,7 @@
 
 ## Finance Tools
 
+- [Automation ROI Calculator](https://webdevdesignz.com/ai-roi-calculator) - Free calculator that shows whether a repetitive task is worth automating: yearly hours and cost, savings and payback in months, with the formula shown. No signup.
 - [Investor.gov Calculators](https://www.investor.gov/financial-tools-calculators) - Financial calculators and investing tools from the U.S. Securities and Exchange Commission.
 - [NerdWallet Calculators](https://www.nerdwallet.com/calculators) - Financial calculators covering loans, mortgages, investments, and personal finance.
 - [Bankrate Calculators](https://www.bankrate.com/calculators/) - Financial calculators for mortgages, loans, savings, and other financial decisions.
