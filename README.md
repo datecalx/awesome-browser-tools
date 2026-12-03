@@ -52,6 +52,7 @@
 
 ## Developer Tools
 
+- [Canonical Host Handoff Audit](https://kit.chcbz.net/tools/canonical-host-handoff/) - Checks an exported list of pages and their canonical URLs against the intended hostname, flagging missing values and unexpected hosts locally.
 - [JSON Formatter](https://jsonformatter.org/) - Format, validate, and work with JSON data.
 - [DevTools](https://devtools.tech/) - Collection of useful browser-based developer utilities.
 - [NextReset](https://nextreset.ai/) - Free Codex reset-history and official AI-service incident reference with a browser-local personal countdown.
