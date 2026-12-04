@@ -121,6 +121,7 @@
 - [My Daily](https://bestdaily.games/my-daily/) - Free browser-stored checklist for daily puzzles with direct links to each game's publisher.
 - [Pressure Washer Fix](https://pressurewasherfix.com) - Free troubleshooting guides for common pressure washer problems.
 - [StagePeek](https://stagepeek.live/) - Interactive 2D seating charts and 3D concert stage-view simulator across 201 global venues with 1x-10x zoom, free without login.
+- [getgiffgaff UK SIM Tools](https://getgiffgaff.com/en/tools/) - Free zero-login browser toolkit for UK and overseas physical SIM users, including a keep-number .ics calendar reminder, roaming cost calculator, UK postcode validator, and eSIM compatibility checker.
 
 ---
 
