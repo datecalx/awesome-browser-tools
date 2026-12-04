@@ -22,6 +22,7 @@
 
 ## Calculators
 
+- [Billsmith Calculators](https://billsmith.app/calculators/) - Free calculators for construction, electrical, HVAC, plumbing and pools, plus unit converters, with no sign-up.
 - [Calculator.net](https://www.calculator.net/) - Large collection of financial, health, math, time, and everyday calculators.
 - [Concrete Calculator](https://concretecalculator.org/) - Free concrete volume, weight, and bag estimator for slabs, columns, tubes, curbs, and stairs, with PDF report export.
 - [DateCalx](https://datecalx.com/) - Free online calculators for dates, age, business days, countdowns, calendars, and time.
