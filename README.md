@@ -84,6 +84,7 @@
 - [NerdWallet Calculators](https://www.nerdwallet.com/calculators) - Financial calculators covering loans, mortgages, investments, and personal finance.
 - [Bankrate Calculators](https://www.bankrate.com/calculators/) - Financial calculators for mortgages, loans, savings, and other financial decisions.
 - [Stock Average Calculator](https://stockavg.com/) - Share cost basis and average price calculator with each step of the arithmetic printed, free and no signup.
+- [CryptoInvoice & PayLink](https://vutantai95.github.io/paydesk-tools/tools/crypto-invoice/index.html) - Free browser-based crypto invoice and shareable read-only PayLink generator for USDT, USDC, BNB, ETH, SOL, and BTC with 100% offline SVG QR codes and A4 PDF export, no signup required.
 
 ## Health & Fitness
 
