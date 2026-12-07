@@ -54,6 +54,7 @@
 
 ## Developer Tools
 
+- [Device Tool Shed Screen Resolution Checker](https://devicetoolshed.com/screen-resolution/) - Report device pixel ratio, browser viewport size, and screen dimensions when testing responsive layouts.
 - [JSON Formatter](https://jsonformatter.org/) - Format, validate, and work with JSON data.
 - [DevTools](https://devtools.tech/) - Collection of useful browser-based developer utilities.
 - [NextReset](https://nextreset.ai/) - Free Codex reset-history and official AI-service incident reference with a browser-local personal countdown.
