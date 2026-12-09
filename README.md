@@ -94,6 +94,7 @@
 ## Health & Fitness
 
 - [Caffeine Curve](https://artigram.cafeboon.com/p/zuchv7m) - Tap your drinks onto a timeline to see the caffeine left at bedtime and the latest sip time for each drink.
+- [SipCalcs – Starbucks Calorie Calculator](https://sipcalcs.com/) - Calculate Starbucks drink calories and explore nutrition estimates for customized beverages, including milk, syrups, toppings, and other ingredients.
 - [Calculator.net Health Calculators](https://www.calculator.net/health-calculator.html) - Health and fitness calculators including BMI, calorie, body fat, and related tools.
 - [Mayo Clinic BMI Calculator](https://www.mayoclinic.org/healthy-lifestyle/weight-loss/in-depth/bmi-calculator/itt-20084938) - Calculate body mass index.
 - [TDEE Calculator](https://tdeecalculator.net/) - Estimate total daily energy expenditure and calorie needs.
