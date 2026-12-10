@@ -107,6 +107,7 @@
 
 - [APPLORE PNG to SVG](https://applore.app/png-to-svg) - Convert PNG, JPG or WebP icons and logos to full-color SVG; the free trace runs in your browser with no upload or signup.
 - [FileOnTap](https://fileontap.com/) - Free browser-based image and PDF converter; processing stays on the device, with no upload or account required.
+- [FotoApta](https://fotoapta.com/en/) - Check document photo size and framing in your browser, then export a JPG, 4×6 print sheet, or A4 PDF. Free with no signup or image upload.
 - [Free Image Resizer](https://free-image-resizer.web-free.site/en/) - Resize, compress, crop, rotate and convert images (HEIC, WebP, PNG, JPG) in the browser without uploading files.
 - [Image to ASCII](https://imagetoascii.art/) - Convert images into ASCII character art locally in your browser and export TXT, PNG or SVG; free, with no signup.
 - [Nutilz SVG to PNG Converter](https://nutilz.com/svg-to-png) - Convert SVG files to PNG online free, with custom width, background, and scale. No upload, runs entirely in your browser.
