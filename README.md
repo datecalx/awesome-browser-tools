@@ -131,6 +131,7 @@
 
 ## Productivity Tools
 
+- [500Toolbox](https://www.500toolbox.com/) - Free collection of 500+ online tools in 20 categories (PDF, image, text, developer, calculators, converters, games). 467 tools run on the user's device; 51 heavier conversions process on the server with files deleted after processing.
 - [Notion](https://www.notion.so/) - Workspace for notes, documents, databases, and project organization.
 - [Trello](https://trello.com/) - Visual task and project management boards.
 - [Google Keep](https://keep.google.com/) - Simple browser-based notes and lists.
