@@ -72,6 +72,7 @@
 - [Character Counter](https://charactercounter.com/) - Count characters, words, sentences, and lines.
 - [Duplicate Word Finder](https://textbases.app/text-tools/duplicate-word-finder/) - Find repeated words in text to help with proofreading and revision.
 - [Diffchecker](https://www.diffchecker.com/) - Compare text and identify differences between documents.
+- [Online Ctrl+H](https://ctrlh.pages.dev/) - Free find and replace tool with regex, match case, whole word and per-line mode; runs entirely in the browser, no signup.
 
 ## Generators
 
