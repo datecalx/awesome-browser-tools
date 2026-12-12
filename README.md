@@ -56,6 +56,7 @@
 
 ## Developer Tools
 
+- [AutoCat Dev Tools](https://autocatsol.com/dev/) - Thirty-two single-purpose developer utilities (JWT decoder, cron parser, regex tester, UUID and SHA-256, base58, PDF merge, image compressor), each a static page that runs in the tab with no install, account or upload.
 - [JSON Formatter](https://jsonformatter.org/) - Format, validate, and work with JSON data.
 - [DevTools](https://devtools.tech/) - Collection of useful browser-based developer utilities.
 - [NextReset](https://nextreset.ai/) - Free Codex reset-history and official AI-service incident reference with a browser-local personal countdown.
