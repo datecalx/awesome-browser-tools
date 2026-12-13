@@ -30,6 +30,7 @@
 - [Free Online Calculator](https://free-online-calculator.web-free.site/en/) - Collection of everyday online calculators with instant results, no sign-up, and offline use after the page loads.
 - [Lawn Mowing Cost Calculator](https://lawnmowingcalculator.com) - Free calculator for lawn mowing cost estimates by area, rate, and extras.
 - [Mini Golf Cost Calculator](https://minigolfspots.com/mini-golf-cost-calculator) - Estimate mini-golf outing costs from entered prices, player counts, fees, tax and deposits.
+- [My Statistics Calculator](https://mystatisticscalculator.com/) - Free statistics calculators for mean, median, standard deviation, probability and more.
 - [Naratake Food Cost Calculator](https://naratake.com/en/tools/food-cost-calculator) - Free per-portion food cost and menu pricing calculator with target profit margin.
 - [Omni Calculator](https://www.omnicalculator.com/) - Extensive collection of calculators covering science, finance, health, and everyday calculations.
 - [Percentage Calculator](https://musetool.online/tools/percentage-calculator/) - Free percentage calculator for percentages, increases, decreases and percentage change, no sign-up.
