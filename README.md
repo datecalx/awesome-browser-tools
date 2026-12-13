@@ -88,6 +88,7 @@
 
 ## Finance Tools
 
+- [Amount Column Check](https://cenluma.itch.io/amount-column-check) - Flags ambiguous decimals, blank rows and credit signs before totaling a pasted column in USD, EUR or GBP.
 - [Investor.gov Calculators](https://www.investor.gov/financial-tools-calculators) - Financial calculators and investing tools from the U.S. Securities and Exchange Commission.
 - [NerdWallet Calculators](https://www.nerdwallet.com/calculators) - Financial calculators covering loans, mortgages, investments, and personal finance.
 - [PayCalcUSA](https://paycalcusa.com/) - Free paycheck calculator for all 50 US states — see your take-home pay after federal and state taxes, plus salary-to-hourly and overtime converters.
