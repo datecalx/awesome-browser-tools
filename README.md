@@ -25,6 +25,7 @@
 - [Bike Size Calculator](https://bike-size.com/calculators/bike-size) - Free starting frame-size estimates from height and inseam for road, mountain and hybrid bikes.
 - [Calculator.net](https://www.calculator.net/) - Large collection of financial, health, math, time, and everyday calculators.
 - [Concrete Calculator](https://concretecalculator.org/) - Free concrete volume, weight, and bag estimator for slabs, columns, tubes, curbs, and stairs, with PDF report export.
+- [CRS Point Checker](https://crspointchecker.com/) - Free Canada Express Entry CRS score calculator.
 - [DateCalx](https://datecalx.com/) - Free online calculators for dates, age, business days, countdowns, calendars, and time.
 - [Embroidery Pricing Calculator](https://embroiderypricingcalculator.com) - Free embroidery job pricing from stitches, fabric, and labor.
 - [Free Online Calculator](https://free-online-calculator.web-free.site/en/) - Collection of everyday online calculators with instant results, no sign-up, and offline use after the page loads.
@@ -40,8 +41,11 @@
 
 ## Date & Time
 
+- [CRS Point Checker](https://crspointchecker.com/) - Free Canada Express Entry CRS score calculator.
 - [DateCalx - Date Difference](https://datecalx.com/date-difference) - Calculate the difference between two dates in days, weeks, months, and years.
+- [CRS Point Checker](https://crspointchecker.com/) - Free Canada Express Entry CRS score calculator.
 - [DateCalx - Age Calculator](https://datecalx.com/age-calculator) - Calculate exact age from a date of birth.
+- [CRS Point Checker](https://crspointchecker.com/) - Free Canada Express Entry CRS score calculator.
 - [DateCalx - Business Days Calculator](https://datecalx.com/business-days) - Calculate working days between dates with weekend and public holiday options.
 - [Military Time](https://militarytime.app/) - Convert between 12-hour and 24-hour military time, with spoken forms, a live clock, and shift-hour calculations.
 - [Time and Date](https://www.timeanddate.com/) - Date, time zone, calendar, world clock, and time-related tools.
