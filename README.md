@@ -131,6 +131,7 @@
 
 ## Productivity Tools
 
+- [FreeWebApp](https://freewebapp.pages.dev/) - Free online tools and apps hub (BentoPDF, File Viewer, miniPaint, Drawnix, OpenReel Video and more), no sign-up, install or subscription.
 - [Notion](https://www.notion.so/) - Workspace for notes, documents, databases, and project organization.
 - [Trello](https://trello.com/) - Visual task and project management boards.
 - [Google Keep](https://keep.google.com/) - Simple browser-based notes and lists.
