@@ -41,11 +41,8 @@
 
 ## Date & Time
 
-- [CRS Point Checker](https://crspointchecker.com/) - Free Canada Express Entry CRS score calculator.
 - [DateCalx - Date Difference](https://datecalx.com/date-difference) - Calculate the difference between two dates in days, weeks, months, and years.
-- [CRS Point Checker](https://crspointchecker.com/) - Free Canada Express Entry CRS score calculator.
 - [DateCalx - Age Calculator](https://datecalx.com/age-calculator) - Calculate exact age from a date of birth.
-- [CRS Point Checker](https://crspointchecker.com/) - Free Canada Express Entry CRS score calculator.
 - [DateCalx - Business Days Calculator](https://datecalx.com/business-days) - Calculate working days between dates with weekend and public holiday options.
 - [Military Time](https://militarytime.app/) - Convert between 12-hour and 24-hour military time, with spoken forms, a live clock, and shift-hour calculations.
 - [Time and Date](https://www.timeanddate.com/) - Date, time zone, calendar, world clock, and time-related tools.
