@@ -70,6 +70,7 @@
 - [Free Word Counter](https://free-word-counter.web-free.site/) - Counts words, characters, sentences, paragraphs, reading time and keyword density in the browser; text is not uploaded.
 - [WordCounter](https://wordcounter.net/) - Count words, characters, sentences, and paragraphs.
 - [Character Counter](https://charactercounter.com/) - Count characters, words, sentences, and lines.
+- [CleanText](https://cleantext-app.vercel.app/) - Remove Markdown marks, hard line breaks, double spaces and curly quotes from pasted text, in the browser.
 - [Duplicate Word Finder](https://textbases.app/text-tools/duplicate-word-finder/) - Find repeated words in text to help with proofreading and revision.
 - [Diffchecker](https://www.diffchecker.com/) - Compare text and identify differences between documents.
 
