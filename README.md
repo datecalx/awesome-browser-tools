@@ -125,6 +125,7 @@
 - [Adobe Acrobat Online](https://www.adobe.com/acrobat/online.html) - Browser-based PDF tools for common document tasks.
 - [Free PDF Converter](https://free-pdf-converter.web-free.site/) - Browser-based PDF toolkit (merge, split, compress, convert and related tools); processing runs locally in the browser.
 - [iLovePDF](https://www.ilovepdf.com/) - Online tools for merging, splitting, compressing, and converting PDFs.
+- [JLPT Read Japanese Worksheet Generator](https://jlptread.com/words/worksheet) - Free browser tool to generate printable PDF practice sheets for Hiragana, Katakana, and JLPT kanji with stroke order.
 - [PDF Fan — Inserir páginas em PDF](https://pdf.fan/pt-br/inserir-paginas-pdf/) - Free Brazilian Portuguese tool for inserting selected pages from another PDF or adding blank pages to an existing document.
 - [PdfWord](https://pdfwordtools.pages.dev/) - 61 free PDF tools that run 100% in your browser, no signup, no watermark.
 - [Smallpdf](https://smallpdf.com/) - Collection of browser-based PDF tools and converters.
