@@ -88,6 +88,7 @@
 
 ## Finance Tools
 
+- [eBay Fee Calculator](https://ebay-fee-calculator-xi.vercel.app/) - Free eBay fee calculator showing final value fees by category, including shipping in the fee base, and exactly what sellers keep per order.
 - [Investor.gov Calculators](https://www.investor.gov/financial-tools-calculators) - Financial calculators and investing tools from the U.S. Securities and Exchange Commission.
 - [NerdWallet Calculators](https://www.nerdwallet.com/calculators) - Financial calculators covering loans, mortgages, investments, and personal finance.
 - [PayCalcUSA](https://paycalcusa.com/) - Free paycheck calculator for all 50 US states — see your take-home pay after federal and state taxes, plus salary-to-hourly and overtime converters.
