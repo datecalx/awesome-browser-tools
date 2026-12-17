@@ -94,6 +94,7 @@
 - [Bankrate Calculators](https://www.bankrate.com/calculators/) - Financial calculators for mortgages, loans, savings, and other financial decisions.
 - [Debt Payoff Visualizer](https://sbp-debt-payoff-visualizer.netlify.app/) - Free debt payoff calculator that draws  a payoff timeline and debt-free date, with a what-if slider for extra payments. No signup, nothing uploaded.
 - [Stock Average Calculator](https://stockavg.com/) - Share cost basis and average price calculator with each step of the arithmetic printed, free and no signup.
+- [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app/) - Free calculator comparing published EU packaging EPR registration, authorised representative and eco-fee costs by country (Germany, France, Austria, Spain, Italy) for Amazon, eBay and Etsy sellers, with a register-vs-block view. No sign-up.
 
 ## Health & Fitness
 
