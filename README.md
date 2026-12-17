@@ -93,6 +93,7 @@
 - [PayCalcUSA](https://paycalcusa.com/) - Free paycheck calculator for all 50 US states — see your take-home pay after federal and state taxes, plus salary-to-hourly and overtime converters.
 - [Bankrate Calculators](https://www.bankrate.com/calculators/) - Financial calculators for mortgages, loans, savings, and other financial decisions.
 - [Debt Payoff Visualizer](https://sbp-debt-payoff-visualizer.netlify.app/) - Free debt payoff calculator that draws  a payoff timeline and debt-free date, with a what-if slider for extra payments. No signup, nothing uploaded.
+- [No Tax on Tips Calculator](https://www.toolsy-hub.com/tools/no-tax-on-tips-calculator) - Free US tips deduction calculator for 2025 to 2028: the $25,000 cap and the income phase-out, with IRS sources. Runs in the browser, no signup.
 - [Stock Average Calculator](https://stockavg.com/) - Share cost basis and average price calculator with each step of the arithmetic printed, free and no signup.
 
 ## Health & Fitness
