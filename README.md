@@ -72,6 +72,7 @@
 - [Character Counter](https://charactercounter.com/) - Count characters, words, sentences, and lines.
 - [Duplicate Word Finder](https://textbases.app/text-tools/duplicate-word-finder/) - Find repeated words in text to help with proofreading and revision.
 - [Diffchecker](https://www.diffchecker.com/) - Compare text and identify differences between documents.
+- [SpokesX Video Script Timer](https://www.spokesx.com/tools/ai-spokesperson-script-timer) - Free browser-based script timer and WPM speaking-pace calculator for 15s, 30s, 60s, and 90s spoken videos, with no sign-up.
 
 ## Generators
 
