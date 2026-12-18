@@ -52,6 +52,7 @@
 
 - [Google Unit Converter](https://www.google.com/search?q=unit+converter) - Quick unit conversions directly through Google Search.
 - [ConvertUnits](https://www.convertunits.com/) - Convert units for length, weight, temperature, area, volume, and more.
+- [Qiayan CSV to JSON](https://tools.qiayanai.com/tools/csv-to-json/) - Convert CSV rows to JSON objects while preserving leading zeros in text fields.
 - [UnitConverters.net](https://www.unitconverters.net/) - Collection of unit conversion tools covering many measurement categories.
 
 ## Developer Tools
