@@ -118,6 +118,7 @@
 - [Squoosh](https://squoosh.app/) - Browser-based image compression and optimization tool.
 - [Remove.bg](https://www.remove.bg/) - Remove backgrounds from images online.
 - [Quick Image Kit](https://quickimagekit.com/?utm_source=github&utm_medium=awesome_list&utm_campaign=awesome_browser_tools) - Free browser-local image compressor with exact file-size targets, plus resize, convert, crop and favicon tools; no upload or account required.
+- [SnapShrink](https://snapshrink-tools.pages.dev/) - Free, ad-supported suite of 174+ browser-only image tools: target-KB compression, conversion, resizing, cropping, 300/600 DPI passport and visa photos, 4×6/5×7/A4 print sheets, and EXIF viewing/removal; files stay on your device and the installable PWA works offline.
 - [TinyTools Background Blur](https://tomaserben.com/free-tools/background-blur) - Blur photo backgrounds free in your browser with no signup; photos never upload.
 
 ## PDF Tools
