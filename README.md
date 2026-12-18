@@ -44,6 +44,7 @@
 - [DateCalx - Age Calculator](https://datecalx.com/age-calculator) - Calculate exact age from a date of birth.
 - [DateCalx - Business Days Calculator](https://datecalx.com/business-days) - Calculate working days between dates with weekend and public holiday options.
 - [Military Time](https://militarytime.app/) - Convert between 12-hour and 24-hour military time, with spoken forms, a live clock, and shift-hour calculations.
+- [Mondkalender](https://sternzeichenrechner.de/mondkalender) - Show the moon phase for today and the date and time of every phase in the next six weeks, in German.
 - [Time and Date](https://www.timeanddate.com/) - Date, time zone, calendar, world clock, and time-related tools.
 - [Calculator.net Date Calculator](https://www.calculator.net/date-calculator.html) - Calculate dates, date differences, and related time calculations.
 - [Chinese Calendar Explorer](https://chinesefortunetools.com/chinese-calendar/) - Look up the Chinese lunar date and solar term for a Gregorian date.
