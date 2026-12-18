@@ -34,6 +34,7 @@
 - [Omni Calculator](https://www.omnicalculator.com/) - Extensive collection of calculators covering science, finance, health, and everyday calculations.
 - [Percentage Calculator](https://musetool.online/tools/percentage-calculator/) - Free percentage calculator for percentages, increases, decreases and percentage change, no sign-up.
 - [TuffSearch](https://tuffsearch.com/) - 290+ free browser-based calculators for paycheck and tax, health, food quantities and game drop chances.
+- [Voltage Drop Calculator](https://bidbacker.com/voltage-drop-calculator?utm_source=awesomebrowsertools&utm_medium=directory&utm_campaign=bidbacker) - Voltage drop and smallest wire size for copper or aluminum, single or three phase, with NEC Table 8 values and the 3% and 5% check, no sign-up.
 - [WattsCalc](https://wattscalc.com) - Free wattage and electricity cost calculator for appliances and devices.
 - [Wolfram Alpha](https://www.wolframalpha.com/) - Computational knowledge engine for mathematics, science, and many other subjects.
 - [WorkroomCalc](https://workroomcalc.co.uk) - Free Roman blind calculator for fabric, lining, rods, rings, and cord estimates.
