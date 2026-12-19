@@ -53,6 +53,7 @@
 - [Google Unit Converter](https://www.google.com/search?q=unit+converter) - Quick unit conversions directly through Google Search.
 - [ConvertUnits](https://www.convertunits.com/) - Convert units for length, weight, temperature, area, volume, and more.
 - [UnitConverters.net](https://www.unitconverters.net/) - Collection of unit conversion tools covering many measurement categories.
+- [Velora Foods Milliliters to Cups Converter](https://velorafoods.store/milliliters-to-cups-converter/) - Free in-browser converter for milliliters to US cups and tablespoons, with no sign-up.
 
 ## Developer Tools
 
