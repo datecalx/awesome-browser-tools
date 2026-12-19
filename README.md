@@ -89,6 +89,7 @@
 ## Finance Tools
 
 - [Investor.gov Calculators](https://www.investor.gov/financial-tools-calculators) - Financial calculators and investing tools from the U.S. Securities and Exchange Commission.
+- [MasterKey Free Tools](https://masterkeydigital.github.io/masterkey-tools/) - Nine free browser-based money calculators (debt payoff, freelance rate, seller margin, Airbnb profit, estate split, contractor bid, SaaS runway) with the formula shown and no signup.
 - [NerdWallet Calculators](https://www.nerdwallet.com/calculators) - Financial calculators covering loans, mortgages, investments, and personal finance.
 - [PayCalcUSA](https://paycalcusa.com/) - Free paycheck calculator for all 50 US states — see your take-home pay after federal and state taxes, plus salary-to-hourly and overtime converters.
 - [Bankrate Calculators](https://www.bankrate.com/calculators/) - Financial calculators for mortgages, loans, savings, and other financial decisions.
