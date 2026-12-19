@@ -106,6 +106,7 @@
 ## Image Tools
 
 - [APPLORE PNG to SVG](https://applore.app/png-to-svg) - Convert PNG, JPG or WebP icons and logos to full-color SVG; the free trace runs in your browser with no upload or signup.
+- [Carbon Studio](https://carbon.deepfundai.com/) - Deterministic 1-bit thermal tattoo stencil previewer, solid-fill hollowing, and cm-exact multi-page PDF tiler running locally in your browser (no signup or upload).
 - [FileOnTap](https://fileontap.com/) - Free browser-based image and PDF converter; processing stays on the device, with no upload or account required.
 - [Free Image Resizer](https://free-image-resizer.web-free.site/en/) - Resize, compress, crop, rotate and convert images (HEIC, WebP, PNG, JPG) in the browser without uploading files.
 - [Image to ASCII](https://imagetoascii.art/) - Convert images into ASCII character art locally in your browser and export TXT, PNG or SVG; free, with no signup.
