@@ -94,6 +94,7 @@
 - [Bankrate Calculators](https://www.bankrate.com/calculators/) - Financial calculators for mortgages, loans, savings, and other financial decisions.
 - [Debt Payoff Visualizer](https://sbp-debt-payoff-visualizer.netlify.app/) - Free debt payoff calculator that draws  a payoff timeline and debt-free date, with a what-if slider for extra payments. No signup, nothing uploaded.
 - [Stock Average Calculator](https://stockavg.com/) - Share cost basis and average price calculator with each step of the arithmetic printed, free and no signup.
+- [Acquill Salary vs Dividend Calculator](https://acquill.com/free-tools/salary-vs-dividend) - Compares salary, dividends and the mix that leaves the most cash for the owner of a Canadian corporation, with corporate tax, CPP and 2026 personal tax by province (not Quebec); free, no signup, with its CRA and provincial sources listed.
 
 ## Health & Fitness
 
