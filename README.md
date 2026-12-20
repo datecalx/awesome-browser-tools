@@ -141,6 +141,7 @@
 - [Kite](https://kite.new/) - Collaborative design canvas in the browser where your team and AI agents (Claude, ChatGPT, Cursor, Codex) edit the same file; free plan with unlimited editors and 3 files.
 
 ---
+- [US Soccer Coaching License Pathway](https://soccer-coaching-license-two.vercel.app/) - Free independent guide to the U.S. Soccer coaching license pathway: three-question next-step check, requirements, time and published fees from Grassroots to Pro.
 
 ## Contributing
 
