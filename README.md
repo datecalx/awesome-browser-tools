@@ -25,6 +25,7 @@
 - [Bike Size Calculator](https://bike-size.com/calculators/bike-size) - Free starting frame-size estimates from height and inseam for road, mountain and hybrid bikes.
 - [Calculator.net](https://www.calculator.net/) - Large collection of financial, health, math, time, and everyday calculators.
 - [Concrete Calculator](https://concretecalculator.org/) - Free concrete volume, weight, and bag estimator for slabs, columns, tubes, curbs, and stairs, with PDF report export.
+- [Craftuary Crochet Pattern Checker](https://craftuary.com/check) - Counts every round of a pasted crochet pattern (US or UK terms) and flags stitch counts that don't add up. Free, no account.
 - [DateCalx](https://datecalx.com/) - Free online calculators for dates, age, business days, countdowns, calendars, and time.
 - [Embroidery Pricing Calculator](https://embroiderypricingcalculator.com) - Free embroidery job pricing from stitches, fabric, and labor.
 - [Free Online Calculator](https://free-online-calculator.web-free.site/en/) - Collection of everyday online calculators with instant results, no sign-up, and offline use after the page loads.
