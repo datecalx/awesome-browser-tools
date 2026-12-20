@@ -31,6 +31,7 @@
 - [Lawn Mowing Cost Calculator](https://lawnmowingcalculator.com) - Free calculator for lawn mowing cost estimates by area, rate, and extras.
 - [Mini Golf Cost Calculator](https://minigolfspots.com/mini-golf-cost-calculator) - Estimate mini-golf outing costs from entered prices, player counts, fees, tax and deposits.
 - [Naratake Food Cost Calculator](https://naratake.com/en/tools/food-cost-calculator) - Free per-portion food cost and menu pricing calculator with target profit margin.
+- [NumberGauge](https://numbergauge.com/) - Free browser-based calculators for automation payback, Zapier/Make/n8n/Pabbly cost, email marketing cost, email list value, SaaS LTV and churn, and affiliate program profit. No signup.
 - [Omni Calculator](https://www.omnicalculator.com/) - Extensive collection of calculators covering science, finance, health, and everyday calculations.
 - [Percentage Calculator](https://musetool.online/tools/percentage-calculator/) - Free percentage calculator for percentages, increases, decreases and percentage change, no sign-up.
 - [TuffSearch](https://tuffsearch.com/) - 290+ free browser-based calculators for paycheck and tax, health, food quantities and game drop chances.
