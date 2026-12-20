@@ -33,6 +33,7 @@
 - [Naratake Food Cost Calculator](https://naratake.com/en/tools/food-cost-calculator) - Free per-portion food cost and menu pricing calculator with target profit margin.
 - [Omni Calculator](https://www.omnicalculator.com/) - Extensive collection of calculators covering science, finance, health, and everyday calculations.
 - [Percentage Calculator](https://musetool.online/tools/percentage-calculator/) - Free percentage calculator for percentages, increases, decreases and percentage change, no sign-up.
+- [Table Capacity Calculator](https://seatingchartplan.com/free-tools/table-capacity-calculator) - Free browser calculator for estimating how many 60-inch round, 72-inch round, banquet, or crescent tables fit a reception room with 60-inch standard and 72-inch wheelchair/service aisle clearances.
 - [TuffSearch](https://tuffsearch.com/) - 290+ free browser-based calculators for paycheck and tax, health, food quantities and game drop chances.
 - [WattsCalc](https://wattscalc.com) - Free wattage and electricity cost calculator for appliances and devices.
 - [Wolfram Alpha](https://www.wolframalpha.com/) - Computational knowledge engine for mathematics, science, and many other subjects.
