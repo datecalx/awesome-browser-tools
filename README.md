@@ -108,6 +108,7 @@
 - [APPLORE PNG to SVG](https://applore.app/png-to-svg) - Convert PNG, JPG or WebP icons and logos to full-color SVG; the free trace runs in your browser with no upload or signup.
 - [FileOnTap](https://fileontap.com/) - Free browser-based image and PDF converter; processing stays on the device, with no upload or account required.
 - [Free Image Resizer](https://free-image-resizer.web-free.site/en/) - Resize, compress, crop, rotate and convert images (HEIC, WebP, PNG, JPG) in the browser without uploading files.
+- [HeicJet HEIC to JPG](https://heicjet.com/heic-to-jpg/) - Browser-local iPhone HEIC to JPG converter (Web Worker + Canvas) supporting 20-photo batches, ZIP export, and JPEG EXIF preservation without file uploads.
 - [Image to ASCII](https://imagetoascii.art/) - Convert images into ASCII character art locally in your browser and export TXT, PNG or SVG; free, with no signup.
 - [Nutilz SVG to PNG Converter](https://nutilz.com/svg-to-png) - Convert SVG files to PNG online free, with custom width, background, and scale. No upload, runs entirely in your browser.
 - [FileOnTap HEIC to PNG Converter](https://fileontap.com/heic-to-png/) - Convert HEIC images to PNG for free with no signup or upload; files are processed locally in your browser.
