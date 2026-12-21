@@ -22,6 +22,7 @@
 
 ## Calculators
 
+- [AI and Automation ROI Calculator](https://webdevdesignz.com/ai-roi-calculator) - Estimates manual-task costs and automation payback; email required to view results.
 - [Bike Size Calculator](https://bike-size.com/calculators/bike-size) - Free starting frame-size estimates from height and inseam for road, mountain and hybrid bikes.
 - [Calculator.net](https://www.calculator.net/) - Large collection of financial, health, math, time, and everyday calculators.
 - [Concrete Calculator](https://concretecalculator.org/) - Free concrete volume, weight, and bag estimator for slabs, columns, tubes, curbs, and stairs, with PDF report export.
