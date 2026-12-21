@@ -137,6 +137,9 @@
 - [SkyCOTL Tools](https://skycotl.tools) - Free guides and calculators for Sky: Children of the Light.
 - [My Daily](https://bestdaily.games/my-daily/) - Free browser-stored checklist for daily puzzles with direct links to each game's publisher.
 - [Pressure Washer Fix](https://pressurewasherfix.com) - Free troubleshooting guides for common pressure washer problems.
+- 
+- [RunLumi Web Apps](https://runlumi.app/webapps) - 236 free browser utilities for text, developer, image, PDF, converter, and calculator tasks running locally with no signup or uploads.
+
 - [StagePeek](https://stagepeek.live/) - Interactive 2D seating charts and 3D concert stage-view simulator across 201 global venues with 1x-10x zoom, free without login.
 - [Kite](https://kite.new/) - Collaborative design canvas in the browser where your team and AI agents (Claude, ChatGPT, Cursor, Codex) edit the same file; free plan with unlimited editors and 3 files.
 
