@@ -72,6 +72,7 @@
 - [Character Counter](https://charactercounter.com/) - Count characters, words, sentences, and lines.
 - [Duplicate Word Finder](https://textbases.app/text-tools/duplicate-word-finder/) - Find repeated words in text to help with proofreading and revision.
 - [Diffchecker](https://www.diffchecker.com/) - Compare text and identify differences between documents.
+- [iOnlineTools Remove Duplicate Lines](https://ionlinetools.com/remove-duplicate-lines) - Remove repeated lines from pasted text locally in the browser.
 
 ## Generators
 
