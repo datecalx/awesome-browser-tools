@@ -113,6 +113,7 @@
 - [FileOnTap HEIC to PNG Converter](https://fileontap.com/heic-to-png/) - Convert HEIC images to PNG for free with no signup or upload; files are processed locally in your browser.
 - [Offline GIF Editor](https://offlinegifeditor.com/) - 100% client-side browser GIF studio for cropping, Discord/Slack size compression, flood-fill background removal, merging, and WebP/APNG/MP4 conversion with zero uploads.
 - [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and upscale existing pixel art locally in the browser, for free and without signup.
+- [SpriteSheetGen](https://spritesheetgen.com/sprite-sheet-cutter/) - Cuts a sprite sheet into separate transparent PNG frames in the browser with automatic grid detection; no upload or sign-up.
 - [TinyMast](https://tinymast.com/image-compress/) - Compress up to 100 JPG, PNG, WebP or GIF images per batch to a per-file KB target, with ZIP download; free, no account and no watermark.
 - [TinyPNG](https://tinypng.com/) - Compress PNG and JPEG images online.
 - [Squoosh](https://squoosh.app/) - Browser-based image compression and optimization tool.
