@@ -28,6 +28,7 @@
 - [DateCalx](https://datecalx.com/) - Free online calculators for dates, age, business days, countdowns, calendars, and time.
 - [Embroidery Pricing Calculator](https://embroiderypricingcalculator.com) - Free embroidery job pricing from stitches, fabric, and labor.
 - [Free Online Calculator](https://free-online-calculator.web-free.site/en/) - Collection of everyday online calculators with instant results, no sign-up, and offline use after the page loads.
+- [Home Sale Net Proceeds Calculator](https://realtorsmatch.com/home-sale-net-proceeds-calculator) - Free seller net sheet that shows what is left after loan payoffs, agent fees and closing costs, for up to three prices.
 - [Lawn Mowing Cost Calculator](https://lawnmowingcalculator.com) - Free calculator for lawn mowing cost estimates by area, rate, and extras.
 - [Mini Golf Cost Calculator](https://minigolfspots.com/mini-golf-cost-calculator) - Estimate mini-golf outing costs from entered prices, player counts, fees, tax and deposits.
 - [Naratake Food Cost Calculator](https://naratake.com/en/tools/food-cost-calculator) - Free per-portion food cost and menu pricing calculator with target profit margin.
