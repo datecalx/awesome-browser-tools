@@ -94,6 +94,7 @@
 - [Bankrate Calculators](https://www.bankrate.com/calculators/) - Financial calculators for mortgages, loans, savings, and other financial decisions.
 - [Debt Payoff Visualizer](https://sbp-debt-payoff-visualizer.netlify.app/) - Free debt payoff calculator that draws  a payoff timeline and debt-free date, with a what-if slider for extra payments. No signup, nothing uploaded.
 - [Stock Average Calculator](https://stockavg.com/) - Share cost basis and average price calculator with each step of the arithmetic printed, free and no signup.
+- [Stripe Fee Calculator](https://plandalf.com/tools/stripe-fee-calculator) - Shows the Stripe fee and effective rate for a payment, or what to charge to receive a set amount, in six regions.
 
 ## Health & Fitness
 
