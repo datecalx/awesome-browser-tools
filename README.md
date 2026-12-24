@@ -52,6 +52,7 @@
 
 - [Google Unit Converter](https://www.google.com/search?q=unit+converter) - Quick unit conversions directly through Google Search.
 - [ConvertUnits](https://www.convertunits.com/) - Convert units for length, weight, temperature, area, volume, and more.
+- [PitchShiftLab](https://pitchshiftlab.com/) - Free browser-local WASM audio pitch (±12 semitones, 432 Hz), key, and pitch-locked BPM (0.5x–2.0x) changer with WAV/MP3 export and zero uploads.
 - [UnitConverters.net](https://www.unitconverters.net/) - Collection of unit conversion tools covering many measurement categories.
 
 ## Developer Tools
