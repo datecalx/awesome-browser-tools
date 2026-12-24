@@ -124,6 +124,7 @@
 
 - [Adobe Acrobat Online](https://www.adobe.com/acrobat/online.html) - Browser-based PDF tools for common document tasks.
 - [Free PDF Converter](https://free-pdf-converter.web-free.site/) - Browser-based PDF toolkit (merge, split, compress, convert and related tools); processing runs locally in the browser.
+- [GladDoc PDF Tools](https://gladdoc.com/pdf-tools) - Free browser-based PDF tools to merge, compress to an exact size, convert, edit and sign PDFs, with files staying on your device and no sign-up, daily limit or watermark.
 - [iLovePDF](https://www.ilovepdf.com/) - Online tools for merging, splitting, compressing, and converting PDFs.
 - [PDF Fan — Inserir páginas em PDF](https://pdf.fan/pt-br/inserir-paginas-pdf/) - Free Brazilian Portuguese tool for inserting selected pages from another PDF or adding blank pages to an existing document.
 - [PdfWord](https://pdfwordtools.pages.dev/) - 61 free PDF tools that run 100% in your browser, no signup, no watermark.
