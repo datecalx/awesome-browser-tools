@@ -94,6 +94,7 @@
 - [Bankrate Calculators](https://www.bankrate.com/calculators/) - Financial calculators for mortgages, loans, savings, and other financial decisions.
 - [Debt Payoff Visualizer](https://sbp-debt-payoff-visualizer.netlify.app/) - Free debt payoff calculator that draws  a payoff timeline and debt-free date, with a what-if slider for extra payments. No signup, nothing uploaded.
 - [Stock Average Calculator](https://stockavg.com/) - Share cost basis and average price calculator with each step of the arithmetic printed, free and no signup.
+- [SEPADesk](https://sepadesk.com/en/camt-053-zu-excel-datev) - Free browser-local SEPA ISO 20022 viewer, validator, and camt.053-to-Excel/DATEV converter with no signup and no file upload.
 
 ## Health & Fitness
 
