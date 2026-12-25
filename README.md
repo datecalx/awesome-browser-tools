@@ -93,6 +93,7 @@
 - [PayCalcUSA](https://paycalcusa.com/) - Free paycheck calculator for all 50 US states — see your take-home pay after federal and state taxes, plus salary-to-hourly and overtime converters.
 - [Bankrate Calculators](https://www.bankrate.com/calculators/) - Financial calculators for mortgages, loans, savings, and other financial decisions.
 - [Debt Payoff Visualizer](https://sbp-debt-payoff-visualizer.netlify.app/) - Free debt payoff calculator that draws  a payoff timeline and debt-free date, with a what-if slider for extra payments. No signup, nothing uploaded.
+- [Paycheck Splitter](https://fadedflystv-cyber.github.io/paycheck-splitter/) - Free paycheck splitter that divides take-home pay across bills, savings and spending by percentage or fixed amount, and shows what is left over. Runs in the browser, no signup.
 - [Stock Average Calculator](https://stockavg.com/) - Share cost basis and average price calculator with each step of the arithmetic printed, free and no signup.
 
 ## Health & Fitness
