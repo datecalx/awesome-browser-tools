@@ -92,6 +92,7 @@
 - [NerdWallet Calculators](https://www.nerdwallet.com/calculators) - Financial calculators covering loans, mortgages, investments, and personal finance.
 - [PayCalcUSA](https://paycalcusa.com/) - Free paycheck calculator for all 50 US states — see your take-home pay after federal and state taxes, plus salary-to-hourly and overtime converters.
 - [Bankrate Calculators](https://www.bankrate.com/calculators/) - Financial calculators for mortgages, loans, savings, and other financial decisions.
+- [Debt Payoff Calculator](https://fadedflystv-cyber.github.io/debt-payoff-calculator/) - Free debt payoff calculator that compares the snowball and avalanche methods month by month, with payoff time and total interest for each. Runs in the browser, no signup.
 - [Debt Payoff Visualizer](https://sbp-debt-payoff-visualizer.netlify.app/) - Free debt payoff calculator that draws  a payoff timeline and debt-free date, with a what-if slider for extra payments. No signup, nothing uploaded.
 - [Stock Average Calculator](https://stockavg.com/) - Share cost basis and average price calculator with each step of the arithmetic printed, free and no signup.
 
