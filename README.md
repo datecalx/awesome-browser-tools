@@ -60,6 +60,7 @@
 - [DevTools](https://devtools.tech/) - Collection of useful browser-based developer utilities.
 - [NextReset](https://nextreset.ai/) - Free Codex reset-history and official AI-service incident reference with a browser-local personal countdown.
 - [Regex101](https://regex101.com/) - Test and debug regular expressions with detailed explanations.
+- [TryToolz Regex Tester](https://trytoolz.com/regex-tester/) - Test regular expressions against sample text in the browser, free with no signup.
 - [CSV Reconciliation Checker](https://joysky77.github.io/csv-cleanup-services/csv-reconciliation-checker.html) - Compare two CSV files locally by one exact unique key, with no upload, login, ads, or tracking.
 - [CyberChef](https://gchq.github.io/CyberChef/) - Browser-based data analysis, encoding, decoding, and transformation toolkit.
 - [JSONPath Tester](https://alltoolsverse.com/tools/json-path-tester/) - Test JSONPath expressions against JSON and view every matching value in the browser.
