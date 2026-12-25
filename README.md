@@ -94,6 +94,7 @@
 - [Bankrate Calculators](https://www.bankrate.com/calculators/) - Financial calculators for mortgages, loans, savings, and other financial decisions.
 - [Debt Payoff Visualizer](https://sbp-debt-payoff-visualizer.netlify.app/) - Free debt payoff calculator that draws  a payoff timeline and debt-free date, with a what-if slider for extra payments. No signup, nothing uploaded.
 - [Stock Average Calculator](https://stockavg.com/) - Share cost basis and average price calculator with each step of the arithmetic printed, free and no signup.
+- [Etsy Fee Calculator](https://etsy-fee-calculator-six.vercel.app/) - Free, no sign-up: every Etsy fee line by line ($0.20 listing, 6.5% transaction on price + shipping charged, 3% + $0.25 US payment processing, 15%/12% Offsite Ads), plus profit, margin and break-even price. Worked example: a $100 item leaves $90.05 after $9.95 in standard fees.
 
 ## Health & Fitness
 
