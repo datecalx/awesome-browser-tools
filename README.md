@@ -64,6 +64,7 @@
 - [CyberChef](https://gchq.github.io/CyberChef/) - Browser-based data analysis, encoding, decoding, and transformation toolkit.
 - [JSONPath Tester](https://alltoolsverse.com/tools/json-path-tester/) - Test JSONPath expressions against JSON and view every matching value in the browser.
 - [Client Close Kit](https://darweesh128-cmd.github.io/client-close-kit/) - Free MIT browser freelance tools: invoice, quote, timesheet, intake, late-fee, kickoff email (no signup).
+- [Zetrenoid](https://zetrenoid.com/) - Free browser-based data file tools: CSV cleaner, validator, merger and splitter, Excel duplicate remover and sheet splitter, Parquet and SQLite viewers, with no signup and no upload.
 
 ## Text Tools
 
