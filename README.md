@@ -56,6 +56,7 @@
 
 ## Developer Tools
 
+- [AI Crawler Checker](https://staila.app/ai-crawler-checker) - Check whether robots.txt, a firewall or a noindex tag keeps GPTBot, ClaudeBot, PerplexityBot and other AI agents away from a site, free with no sign-up.
 - [JSON Formatter](https://jsonformatter.org/) - Format, validate, and work with JSON data.
 - [DevTools](https://devtools.tech/) - Collection of useful browser-based developer utilities.
 - [NextReset](https://nextreset.ai/) - Free Codex reset-history and official AI-service incident reference with a browser-local personal countdown.
