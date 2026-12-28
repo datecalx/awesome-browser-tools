@@ -85,6 +85,7 @@
 - [kdpbook.io Word Search Maker](https://kdpbook.io/kdp/word-search-maker) - Free printable word search made from your own words, with an answer key and no signup.
 - [Lithophane Maker](https://mint.gg/lithophane-maker) - Free tool that turns a photo into a flat or curved 3D-printable lithophane, with STL and 3MF download and no signup.
 - [StitchXCross](https://stitchxcross.com/) - Free cross stitch pattern maker that turns a photo into a DMC floss chart or lets you draw one, with unwatermarked PDF export and no signup.
+- [SVGTOSTL3MF.COM](https://www.svgtostl3mf.com/) - Convert SVG files, traced PNG/JPG logos, and Wi-Fi QR codes into millimeter STL and multi-color 3MF files in the browser, with no upload or login.
 
 ## Finance Tools
 
