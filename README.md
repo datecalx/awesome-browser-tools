@@ -139,6 +139,7 @@
 - [Pressure Washer Fix](https://pressurewasherfix.com) - Free troubleshooting guides for common pressure washer problems.
 - [StagePeek](https://stagepeek.live/) - Interactive 2D seating charts and 3D concert stage-view simulator across 201 global venues with 1x-10x zoom, free without login.
 - [Kite](https://kite.new/) - Collaborative design canvas in the browser where your team and AI agents (Claude, ChatGPT, Cursor, Codex) edit the same file; free plan with unlimited editors and 3 files.
+- [LabelRows](https://labelrows.com/) - Print mailing labels from CSV or pasted addresses in your browser, one sheet at a time for free.
 
 ---
 
