@@ -23,6 +23,7 @@
 ## Calculators
 
 - [Bike Size Calculator](https://bike-size.com/calculators/bike-size) - Free starting frame-size estimates from height and inseam for road, mountain and hybrid bikes.
+- [CalcNest](https://calcnest.top/) - Free browser-based calculators and converters for finance, health, math, dates, construction, and unit conversion, with formulas and printable worksheets.
 - [Calculator.net](https://www.calculator.net/) - Large collection of financial, health, math, time, and everyday calculators.
 - [Concrete Calculator](https://concretecalculator.org/) - Free concrete volume, weight, and bag estimator for slabs, columns, tubes, curbs, and stairs, with PDF report export.
 - [DateCalx](https://datecalx.com/) - Free online calculators for dates, age, business days, countdowns, calendars, and time.
