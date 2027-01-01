@@ -95,6 +95,7 @@
 - [Debt Payoff Visualizer](https://sbp-debt-payoff-visualizer.netlify.app/) - Free debt payoff calculator that draws  a payoff timeline and debt-free date, with a what-if slider for extra payments. No signup, nothing uploaded.
 - [Stock Average Calculator](https://stockavg.com/) - Share cost basis and average price calculator with each step of the arithmetic printed, free and no signup.
 
+- [Markup Calculator](https://markupcalculator.store/) - Free markup and margin pricing calculator with reverse-cost and regional tax versions, no sign-up.
 ## Health & Fitness
 
 - [Caffeine Curve](https://artigram.cafeboon.com/p/zuchv7m) - Tap your drinks onto a timeline to see the caffeine left at bedtime and the latest sip time for each drink.
