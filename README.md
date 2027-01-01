@@ -53,6 +53,7 @@
 - [Google Unit Converter](https://www.google.com/search?q=unit+converter) - Quick unit conversions directly through Google Search.
 - [ConvertUnits](https://www.convertunits.com/) - Convert units for length, weight, temperature, area, volume, and more.
 - [UnitConverters.net](https://www.unitconverters.net/) - Collection of unit conversion tools covering many measurement categories.
+- [Joule to Calorie Converter](https://jouletocalorie.online/) - Free bidirectional energy converter distinguishing thermochemical cal_th (4.184 J), International Table cal_IT (4.1868 J) and nutritional kcal (4,184 J), with worked steps.
 
 ## Developer Tools
 
