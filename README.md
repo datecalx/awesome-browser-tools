@@ -53,6 +53,7 @@
 - [Google Unit Converter](https://www.google.com/search?q=unit+converter) - Quick unit conversions directly through Google Search.
 - [ConvertUnits](https://www.convertunits.com/) - Convert units for length, weight, temperature, area, volume, and more.
 - [UnitConverters.net](https://www.unitconverters.net/) - Collection of unit conversion tools covering many measurement categories.
+- [Pascal to Bar Converter](https://pascaltobar.online/) - Free pressure converter using 1 bar = 100,000 Pa, with kPa, MPa, mbar, atm, PSI, Torr and engineering reference tables; no sign-up.
 
 ## Developer Tools
 
