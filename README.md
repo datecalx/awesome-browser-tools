@@ -53,6 +53,7 @@
 - [Google Unit Converter](https://www.google.com/search?q=unit+converter) - Quick unit conversions directly through Google Search.
 - [ConvertUnits](https://www.convertunits.com/) - Convert units for length, weight, temperature, area, volume, and more.
 - [UnitConverters.net](https://www.unitconverters.net/) - Collection of unit conversion tools covering many measurement categories.
+- [Quart to Liter Converter](https://quarttoliter.com/) - Convert US liquid, Imperial and dry quarts to liters and milliliters, with a reference chart.
 
 ## Developer Tools
 
